@@ -1,0 +1,1 @@
+https://github.com/B4ttleMast0r/AutoHotkey-Scripts/blob/master/README.md
